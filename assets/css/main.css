@@ -1,0 +1,420 @@
+.header__avt-icon {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin: 5px 267px;
+}
+
+.head {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background-color: #70d6ff;
+    
+}
+
+.navbar__header {
+    width: 100%;
+    height: 40px;
+    background-color:#d6a4ff;
+    display: flex;
+}
+
+.header__main {
+    display: flex;
+    font-size: 1.4rem;
+    align-items: center;
+    font-weight: 400;
+    margin: 0 20px;
+}
+
+.navbar__home {
+    text-decoration: none;
+    margin: 0 8px;
+    color: #fff;
+}
+
+.navbar__projects {
+    text-decoration: none;
+    margin: 0 8px;
+    color: #fff;
+}
+
+.navbar__about {
+    text-decoration: none;
+    margin: 0 8px;
+    color: #fff;
+}
+
+.navbar__contact {
+    text-decoration: none;
+    margin: 0 8px;
+    color: #fff;
+}
+
+.header__login {
+    margin-left: 262px;
+    font-size: 1.4rem;
+    align-content: center;
+    margin-left: 280px;
+}
+
+.header__login-user {
+    margin: 0 ;
+    color: #fff;
+    font-size: 1.6rem;
+}
+
+.header__login-app {
+    text-decoration: none;
+    margin: 0 4px;
+    color: #fff;
+}
+
+.header__login-icon {
+    margin: 0 4px;
+    color: #fff;
+}
+
+/* main */
+.main {
+    width: 100%;
+    height: 90%;
+    margin-top: 40px;
+    top: 0;
+    left: 0;
+}
+
+.text1  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--text-color);
+
+}
+
+.second__text {
+    display: flex;
+    font-size: 1rem;
+    font-weight: 300;
+    justify-content: center;
+    color: var(--text-color);
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    margin-left: -90px;
+    color: var(--text-color);
+}
+
+.social--icon-facebook {
+    margin: 20px 12px;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.social--icon-youtube {
+    margin: 20px 12px;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.social--icon-github {
+    margin: 20px 12px;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.button__view {
+    width: 112px;
+    height: 42px;
+    background-color:  #8e44ad;
+    display: flex;
+    align-items: center;
+    margin-left: 666px;
+    justify-content: center;
+    border-radius: 30px;
+    color: white;
+    font-size: 1.2rem;
+    text-decoration: none;
+    
+}
+
+.btn__view {
+    color: #Fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-left: 6px;
+    margin-bottom: -16px;
+}
+/* project list */
+.heading__text {
+    font-weight: 500;
+    font-size: 1.3rem;
+    width: 100%;
+    height: 40px;
+    display: block;
+    margin:24px 0;
+    
+}
+
+.projects__list {
+    padding: 0;
+    margin: 0 4px;
+    
+}
+
+.projects__list-item {
+    height: 325px;
+    width: 300px;
+    list-style: none;
+    border-radius: 2px;
+    border: 1px solid #dbdbdb;
+}
+
+.project__img {
+    width: 300px;
+    height: 160px;
+    object-fit: cover;
+    box-shadow: 1px 2px 0 rgba(0, 0, 0, 0.05);
+    padding-bottom: 6px;
+}
+
+.project__name {
+    margin: 4px 2px 4px 12px;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+.projects__list p {
+    font-size: 1.2rem;
+    line-height: 1.4rem;
+    color:#333;
+    margin: 0 4px 4px 12px;
+    font-weight: 200;
+}
+
+.projects {
+    width: 300px;
+}
+.skibidi {
+    width: 268px;
+    display: none;
+    height: 250px;
+}
+
+
+.btn__view-demo {
+    display: flex;
+    color: #fff;
+    background-color: #8e44ad ;
+    justify-content: center;
+    align-content: center;
+    align-items: center ;
+    margin-left: 100px;
+    margin-top: 15px;
+    
+}
+
+.btn__view-demo a {
+    text-decoration: none;
+    color: #Fff;
+}
+.container {
+    display: flex;
+    flex-direction: row;
+    align-self: start;
+}
+
+.picture {
+    display: flex;
+}
+
+.picture__img {
+    height: 500px;
+    width: 453px;
+    object-fit: cover;
+    border-radius:5px;
+    display: flex;
+}
+
+.profile {
+    
+}
+
+.profile__name {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-left: 8px;
+    width: 450px;
+}
+
+.paragraph {
+    max-width: 440px;
+    margin: 0;
+    }
+
+.paragraph1 {
+    line-height: 1.4rem;
+    font-size: 1.2rem;
+    font-weight: 200;
+   margin :2px 0 -6px 8px ;
+}
+.paragraph2 {
+     line-height: 1.4rem;
+    font-size: 1.2rem;
+    font-weight: 200;
+    margin :2px 0 -6px 8px ;
+}
+.paragraph3 {
+     line-height: 1.4rem;
+    font-size: 1.2rem;
+    font-weight: 200;
+    margin :2px 0 -6px 8px ;
+}
+.paragraph4 {
+     line-height: 1.4rem;
+    font-size: 1.2rem;
+    font-weight: 200;
+    margin :2px 0 -6px 8px ;
+}
+.paragraph5 {
+     line-height: 1.4rem;
+    font-size: 1.2rem;
+    font-weight: 200;
+    margin :2px 0 -6px 8px ;
+}
+
+.contact {
+    margin-top: 150px;
+}
+.contact__text {
+    
+}
+
+.contact__name {
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 750;
+    margin-left: -420px;
+    position: relative;
+    
+}
+.contact__email {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 485px;
+    font-size: 1.6rem;
+    font-weight: 200;
+    margin-top: 8px;
+}
+
+.input__email {
+    margin-left: 485px;
+    height: 30px;
+    width: 445px;
+    border: 2px solid #dbdbdb;
+    border-radius: 20px;
+    margin-top: 8px;
+}
+
+.contact__notes {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 485px;
+    font-size: 1.6rem;
+    font-weight: 200;
+    margin-top: 8px;
+}
+
+.input__notes {
+    margin-left: 485px;
+    height: 300px;
+    width: 445px;
+    border: 2px solid #dbdbdb;
+    border-radius: 20px;
+    margin-top: 8px;
+}
+
+.button__note {
+    justify-content: center;
+    margin-top: 16px;
+    display: flex;
+}
+
+.btn__notes {
+    display: flex;
+    background: #8e44ad;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.6rem;
+    height: 30px;
+    width: 445px;
+    margin-left: -104px;
+    border: 1px solid #dbdbdb;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    margin-bottom: 70px;
+}
+
+.under__main {
+    display: flex;
+    font-size: 1.4rem;
+    align-items: center;
+    font-weight: 400;
+    color: #333;
+    justify-content: center;
+    margin-left: -55px;
+    margin-bottom: 36px;
+}
+
+.under__home {
+     margin: 0 8px;
+    color: #8e44ad;
+    text-decoration: none;
+}
+
+.under__projects {
+     margin: 0 8px;
+    color: #8e44ad;
+    text-decoration: none;
+}
+
+
+.under__about {
+     margin: 0 8px;
+    color: #8e44ad;
+    text-decoration: none;
+
+}
+
+.under__contact {
+     margin: 0 8px;
+    color: #8e44ad;
+    text-decoration: none;
+    
+}
+
+.footer {
+}
+
+.footer__text {
+    margin: 20px;
+}
+
+
+.footer__copyright {
+    font-size: 1.2rem;
+    font-weight: 200;
+    display: flex;
+    justify-content: center;
+    color: #333;
+}
